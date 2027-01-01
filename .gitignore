@@ -1,0 +1,5 @@
+# Names of real people and links that contain them. Never publish.
+private/
+
+# Personal Claude Code settings
+.claude/settings.local.json
